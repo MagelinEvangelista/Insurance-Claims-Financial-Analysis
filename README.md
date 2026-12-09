@@ -6,6 +6,14 @@ This project analyzes insurance claims and payment transactions using MySQL to i
 
 The objective is to demonstrate how data analytics can support financial accuracy, risk mitigation, and business decision-making within the insurance industry.
 
+## Excel Financial Dashboard
+
+This dashboard visualizes key financial metrics, monthly payment trends, payment distribution by claim type and state, and potential duplicate payment exposure.
+
+![Insurance Claims Financial Dashboard](dashboard_preview.png)
+
+[Download the Excel Financial Dashboard](04_financial_dashboard.xlsx)
+
 ## Dataset
 
 - 240 insurance claims
